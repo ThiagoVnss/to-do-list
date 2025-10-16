@@ -105,4 +105,5 @@ const deleteTask = (event) => {
     return deleteButton;
 };
 
-}) ()
+}) ();
+
